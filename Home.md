@@ -3,7 +3,7 @@
 
 Right now, the projects first steps will be to indicate the telescope position. As we move forward, motorized positioning will follow. See the project phases listed below.
 
-The pictures in the file listing show the printed test stand for the SA5048B rotary position sensor and the OLED which shows the angle. It's a tiny display, but incredibly clear. This display also has no backlight, so it doesn't give a glow. A fairly good thing when trying to look at stars in the sky. I may find a piece of red plastic to put over it if the color is really a problem. I also have pictures showing the connected circuit to a Raspberry Pi 3 board. Both the position sensor board and the OLED connect via the I2C bus. If anyone is interested, I will post the SCAD and STL files for the stand and the knob. These are very basic shapes, so they are nothing to brag about. They are also specific to the small breadboard I use to mount the sensor.
+The pictures in the file listing show the printed test stand for the SA5048B rotary position sensor and the OLED which shows the angle. It's a tiny display, but incredibly clear. This display also has no backlight, so it doesn't give a glow - a fairly good thing when trying to look at stars in the sky. I may find a piece of red plastic to put over it if the color is really a problem. I also have pictures showing the connected circuit to a Raspberry Pi 3 board. Both the position sensor board and the OLED connect via the I2C bus. If anyone is interested, I will post the SCAD and STL files for the stand and the knob. These are very basic shapes, so they are nothing to brag about. They are also specific to the small breadboard I use to mount the sensor.
 
 **Phase 1:** Position Indication
 
